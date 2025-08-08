@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">My Restaurant</div>
+    <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    <nav>
+        <ul id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+    <section class="hero">
+        <h1>Welcome to Our Restaurant</h1>
+    </section>
+
+    <div class="container">
+        <h2>Delicious Food, Great Ambience</h2>
+        <p>We serve freshly prepared meals with the best ingredients. Come enjoy a wonderful dining experience with us.</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 My Restaurant. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+<script>
+document.getElementById('menu-toggle').addEventListener('click', function() {
+    document.getElementById('nav-links').classList.toggle('active');
+});
+</script>
